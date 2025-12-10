@@ -229,6 +229,18 @@
     width: 100%;
 }
 
+/* Fix outline button visibility on auth pages */
+.auth-form .btn-outline {
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    background: transparent;
+}
+
+.auth-form .btn-outline:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
 .auth-divider {
     display: flex;
     align-items: center;
