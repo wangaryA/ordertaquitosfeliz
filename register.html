@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join the Taquitos Feliz Rewards Program">
+    <title>Create Account | Taquitos Feliz Rewards</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+    <!-- Header -->
+    <header class="auth-header">
+        <div class="container">
+            <a href="index.html" class="auth-logo">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Taquitos Feliz</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="auth-card">
+                <!-- Logo/Brand -->
+                <div class="auth-brand">
+                    <img src="images/pageLogo.png" alt="Taquitos Feliz Dos" class="auth-brand-logo">
+                    <p>Rewards Program</p>
+                </div>
+
+                <!-- Registration Form -->
+                <form class="auth-form" id="register-form">
+                    <h2>Join the Family!</h2>
+                    <p class="auth-subtitle">Create your free rewards account</p>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="firstName" name="firstName" placeholder="First name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="lastName" name="lastName" placeholder="Last name" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="phone" name="phone" placeholder="(206) 555-0123">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" name="password" placeholder="Create a password" required minlength="6">
+                            <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="input-hint">At least 6 characters</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="newsletter" checked>
+                            <span class="checkmark"></span>
+                            Send me exclusive deals and updates
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-gift"></i> Create My Account
+                    </button>
+
+                    <div class="auth-divider">
+                        <span>already have an account?</span>
+                    </div>
+
+                    <a href="login.html" class="btn btn-outline btn-block">
+                        <i class="fas fa-sign-in-alt"></i> Sign In Instead
+                    </a>
+                </form>
+
+                <!-- Demo Notice -->
+                <div class="demo-notice">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Demo Mode: Click "Create My Account" to preview the dashboard</span>
+                </div>
+            </div>
+
+            <!-- Side Info -->
+            <div class="auth-info">
+                <div class="auth-info-content">
+                    <h2>It's Free to Join!</h2>
+
+                    <div class="signup-benefits">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-ticket-alt"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Your Unique Reward Code</h4>
+                                <p>Get a personal code to track your points. Just show it when you order!</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Earn Points Instantly</h4>
+                                <p>Start earning 10 points per $1 spent from your very first order.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-taco"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Free Food Awaits</h4>
+                                <p>Redeem your points for tacos, burritos, drinks, and more!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="promo-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Sign up today and get <strong>50 bonus points</strong>!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+        <p>&copy; 2024 Taquitos Feliz. All rights reserved.</p>
+    </footer>
+
+    <!-- Demo Script -->
+    <script>
+        // Toggle password visibility
+        document.querySelectorAll('.toggle-password').forEach(button => {
+            button.addEventListener('click', function() {
+                const input = this.parentElement.querySelector('input');
+                const icon = this.querySelector('i');
+
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    icon.classList.remove('fa-eye');
+                    icon.classList.add('fa-eye-slash');
+                } else {
+                    input.type = 'password';
+                    icon.classList.remove('fa-eye-slash');
+                    icon.classList.add('fa-eye');
+                }
+            });
+        });
+
+        // Demo: Redirect to dashboard on form submit
+        document.getElementById('register-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Basic validation
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+
+            if (password !== confirmPassword) {
+                alert('Passwords do not match!');
+                return;
+            }
+
+            window.location.href = 'dashboard.html';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taquitos Feliz - Authentic Mexican taco truck in Seattle, WA. Order online for pickup. Serving the best tacos, burritos, and Mexican street food.">
+    <meta name="keywords" content="Taquitos Feliz, Mexican taco truck, Seattle, tacos, burritos, street food, authentic Mexican food, food truck">
+    <title>Taquitos Feliz | Authentic Mexican Taco Truck | Seattle, WA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p><i class="fas fa-truck"></i> Seattle's Favorite Taco Truck! <span class="separator">|</span> <i class="fas fa-clock"></i> Open today until 9 PM</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <img src="images/pageLogo.png" alt="Taquitos Feliz Dos Logo" class="logo-img">
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu" class="nav-link">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#specials" class="nav-link">Specials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reviews" class="nav-link">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#rewards" class="nav-link">Rewards</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#location" class="nav-link">Location</a>
+                    </li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#order" class="btn btn-primary nav-order-btn">Order Pickup</a>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Slideshow -->
+    <section class="hero" id="home">
+        <div class="hero-slideshow">
+            <div class="slide active">
+                <div class="slide-image" style="background-image: url('images/hero-1-placeholder.jpg');">
+                    <!-- Placeholder: Replace with actual food/restaurant image -->
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-image" style="background-image: url('images/hero-2-placeholder.jpg');">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-image" style="background-image: url('images/hero-3-placeholder.jpg');">
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content container">
+            <span class="hero-subtitle">Authentic Mexican Taco Truck</span>
+            <h1 class="hero-title">Taquitos Feliz</h1>
+            <p class="hero-description">Seattle's favorite taco truck bringing you the true flavors of Mexico. Fresh ingredients, traditional recipes, and street food done right.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary btn-lg">View Menu</a>
+                <a href="#order" class="btn btn-outline btn-lg">Order Now</a>
+            </div>
+        </div>
+
+        <!-- Slideshow Controls -->
+        <div class="slideshow-controls">
+            <button class="slide-btn prev" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slide-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+            <button class="slide-btn next" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Quick Info Bar -->
+    <section class="info-bar">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>7413 Fauntleroy Way SW<br>Seattle, WA 98136</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Mon-Sun: 11 AM - 9 PM</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>(206) 555-0123</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-utensils"></i>
+                    <div>
+                        <h4>Services</h4>
+                        <p>Walk-up & Pickup</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <img src="images/about-main-placeholder.jpg" alt="Our Taco Truck" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Taco Truck Image</span>
+                        </div>
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="images/about-secondary-placeholder.jpg" alt="Our Chef" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Chef Image</span>
+                        </div>
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-number">15+</span>
+                        <span class="badge-text">Years of Experience</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">Street Food Done Right</h2>
+                    <p class="about-text">
+                        Welcome to Taquitos Feliz, Seattle's beloved taco truck where every dish tells a story of tradition, family, and passion.
+                        For over 15 years, we've been rolling through the streets bringing authentic Mexican street food to our community.
+                    </p>
+                    <p class="about-text">
+                        Our recipes have been passed down through generations, featuring the freshest ingredients
+                        and traditional cooking techniques that make Mexican street food so beloved around the world.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Fresh Ingredients</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Made with Love</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Family Recipes</span>
+                        </div>
+                    </div>
+
+                    <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Delicious Options</span>
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-desc">Explore our carefully crafted dishes made with authentic recipes and fresh ingredients</p>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="tacos">Tacos</button>
+                <button class="category-btn" data-category="burritos">Burritos</button>
+                <button class="category-btn" data-category="plates">Plates</button>
+                <button class="category-btn" data-category="appetizers">Appetizers</button>
+                <button class="category-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Tacos -->
+                <div class="menu-item" data-category="tacos">
+                    <div class="menu-item-image">
+                        <img src="images/menu/taco-regular-placeholder.jpg" alt="Regular Taco" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <span class="menu-item-badge popular">Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Regular Taco</h3>
+                            <span class="menu-item-price">$3.50</span>
+                        </div>
+                        <p class="menu-item-desc">Soft corn tortilla filled with your choice of meat, cilantro, and onions</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="tacos">
+                    <div class="menu-item-image">
+                        <img src="images/menu/taquitos-rancheros-placeholder.jpg" alt="Taquitos Rancheros" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <span class="menu-item-badge signature">Signature</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Taquitos Rancheros</h3>
+                            <span class="menu-item-price">$12.99</span>
+                        </div>
+                        <p class="menu-item-desc">Crispy rolled tacos served with guacamole, sour cream, and salsa verde</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Plates -->
+                <div class="menu-item" data-category="plates">
+                    <div class="menu-item-image">
+                        <img src="images/menu/pollo-crema-placeholder.jpg" alt="Pollo a la Crema" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <span class="menu-item-badge popular">Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Pollo a la Crema</h3>
+                            <span class="menu-item-price">$15.99</span>
+                        </div>
+                        <p class="menu-item-desc">Tender chicken breast in a rich cream sauce with rice and beans</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="plates">
+                    <div class="menu-item-image">
+                        <img src="images/menu/carnitas-placeholder.jpg" alt="Carnitas Plate" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Carnitas Plate</h3>
+                            <span class="menu-item-price">$16.99</span>
+                        </div>
+                        <p class="menu-item-desc">Slow-cooked pulled pork served with rice, beans, and fresh tortillas</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="plates">
+                    <div class="menu-item-image">
+                        <img src="images/menu/enchiladas-placeholder.jpg" alt="Enchiladas Chipotle" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Enchiladas Chipotle</h3>
+                            <span class="menu-item-price">$14.99</span>
+                        </div>
+                        <p class="menu-item-desc">Three enchiladas smothered in chipotle sauce with sour cream</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="plates">
+                    <div class="menu-item-image">
+                        <img src="images/menu/el-taco-plate-placeholder.jpg" alt="El Taco Plate" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <span class="menu-item-badge signature">Signature</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">El Taco Plate</h3>
+                            <span class="menu-item-price">$13.99</span>
+                        </div>
+                        <p class="menu-item-desc">Three tacos of your choice with rice, beans, and salsa</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Burritos -->
+                <div class="menu-item" data-category="burritos">
+                    <div class="menu-item-image">
+                        <img src="images/menu/burrito-jr-placeholder.jpg" alt="Burrito Jr" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Burrito Jr</h3>
+                            <span class="menu-item-price">$8.99</span>
+                        </div>
+                        <p class="menu-item-desc">A smaller burrito packed with your choice of meat, rice, and beans</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="burritos">
+                    <div class="menu-item-image">
+                        <img src="images/menu/breakfast-burrito-placeholder.jpg" alt="Breakfast Burrito" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <span class="menu-item-badge popular">Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Breakfast Burrito</h3>
+                            <span class="menu-item-price">$9.99</span>
+                        </div>
+                        <p class="menu-item-desc">Scrambled eggs, chorizo, potatoes, and cheese wrapped in a warm tortilla</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="images/menu/guacamole-placeholder.jpg" alt="Fresh Guacamole" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Fresh Guacamole</h3>
+                            <span class="menu-item-price">$7.99</span>
+                        </div>
+                        <p class="menu-item-desc">Made fresh daily with ripe avocados, served with warm tortilla chips</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="images/menu/horchata-placeholder.jpg" alt="Horchata" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-glass-water"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Horchata</h3>
+                            <span class="menu-item-price">$3.99</span>
+                        </div>
+                        <p class="menu-item-desc">Traditional Mexican rice drink with cinnamon</p>
+                        <button class="btn btn-sm btn-outline add-to-cart">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta text-center">
+                <a href="#order" class="btn btn-primary btn-lg">View Full Menu & Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specials Section -->
+    <section class="specials section" id="specials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Limited Time</span>
+                <h2 class="section-title">Today's Specials</h2>
+                <p class="section-desc">Don't miss out on our daily specials and exclusive offers</p>
+            </div>
+
+            <div class="specials-grid">
+                <div class="special-card featured">
+                    <div class="special-badge">Today's Deal</div>
+                    <div class="special-image">
+                        <img src="images/special-1-placeholder.jpg" alt="Daily Special" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-star"></i>
+                            <span>Special Image</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <h3>Taco Tuesday</h3>
+                        <p>All tacos $2.50 each! Choose from carne asada, al pastor, carnitas, and more.</p>
+                        <div class="special-price">
+                            <span class="original">$3.50</span>
+                            <span class="current">$2.50</span>
+                        </div>
+                        <a href="#order" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="special-card">
+                    <div class="special-badge">Weekend</div>
+                    <div class="special-image">
+                        <img src="images/special-2-placeholder.jpg" alt="Weekend Special" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-star"></i>
+                            <span>Special Image</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <h3>Family Platter</h3>
+                        <p>Feeds 4-6 people! Includes tacos, burritos, rice, beans, and all the fixings.</p>
+                        <div class="special-price">
+                            <span class="original">$59.99</span>
+                            <span class="current">$49.99</span>
+                        </div>
+                        <a href="#order" class="btn btn-outline">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="special-card">
+                    <div class="special-badge">Happy Hour</div>
+                    <div class="special-image">
+                        <img src="images/special-3-placeholder.jpg" alt="Happy Hour" onerror="this.parentElement.classList.add('placeholder-active')">
+                        <div class="img-placeholder">
+                            <i class="fas fa-star"></i>
+                            <span>Special Image</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <h3>Appetizer Deal</h3>
+                        <p>3-6 PM daily: Half off all appetizers including nachos, quesadillas, and more!</p>
+                        <div class="special-price">
+                            <span class="discount">50% OFF</span>
+                        </div>
+                        <a href="#order" class="btn btn-outline">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">What People Say</span>
+                <h2 class="section-title">Customer Reviews</h2>
+            </div>
+
+            <!-- Rating Summary -->
+            <div class="rating-summary">
+                <div class="rating-score">
+                    <span class="score">4.8</span>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="review-count">Based on 250+ reviews</span>
+                </div>
+
+                <div class="rating-bars">
+                    <div class="rating-bar">
+                        <span class="rating-label">5 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 78%"></div>
+                        </div>
+                        <span class="rating-percent">78%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">4 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 15%"></div>
+                        </div>
+                        <span class="rating-percent">15%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">3 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 5%"></div>
+                        </div>
+                        <span class="rating-percent">5%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">2 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 1%"></div>
+                        </div>
+                        <span class="rating-percent">1%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">1 star</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 1%"></div>
+                        </div>
+                        <span class="rating-percent">1%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Cards -->
+            <div class="reviews-slider">
+                <div class="reviews-track">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <img src="images/avatar-placeholder.jpg" alt="Reviewer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="avatar-placeholder" style="display: none;">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Maria S.</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <span class="review-date">2 weeks ago</span>
+                        </div>
+                        <p class="review-text">"The best taco truck in Seattle! The carnitas are incredible and the homemade tortillas make all the difference. Staff is always friendly and welcoming."</p>
+                        <div class="review-tags">
+                            <span class="tag">Great Food</span>
+                            <span class="tag">Friendly Staff</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>James T.</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <span class="review-date">1 month ago</span>
+                        </div>
+                        <p class="review-text">"Taco Tuesday is a must! Great prices and even better food. The breakfast burrito is my go-to weekend order. Highly recommend to anyone craving real Mexican flavors."</p>
+                        <div class="review-tags">
+                            <span class="tag">Great Value</span>
+                            <span class="tag">Authentic</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Sarah L.</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                            <span class="review-date">3 weeks ago</span>
+                        </div>
+                        <p class="review-text">"Family-owned gem! The pollo a la crema is out of this world. Perfect portions and always worth the visit. This is our go-to taco truck!"</p>
+                        <div class="review-tags">
+                            <span class="tag">Worth the Trip</span>
+                            <span class="tag">Generous Portions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-nav">
+                    <button class="review-nav-btn prev" aria-label="Previous review">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="review-nav-btn next" aria-label="Next review">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Leave Review CTA -->
+            <div class="review-cta text-center">
+                <p>Enjoyed your meal? We'd love to hear from you!</p>
+                <button class="btn btn-primary" id="leave-review-btn">Leave a Review</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section class="rewards section" id="rewards">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Earn While You Eat</span>
+                <h2 class="section-title">Rewards Program</h2>
+                <p class="section-desc">Join our loyalty program and earn points with every order. The more you visit, the more you save!</p>
+            </div>
+
+            <div class="rewards-content">
+                <div class="rewards-info">
+                    <div class="rewards-steps">
+                        <div class="reward-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Create an Account</h4>
+                                <p>Sign up for free when you place your first online order. It only takes a minute!</p>
+                            </div>
+                        </div>
+                        <div class="reward-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Earn Points</h4>
+                                <p>Every dollar you spend earns you points. Points add up automatically with each order.</p>
+                            </div>
+                        </div>
+                        <div class="reward-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Get Free Food</h4>
+                                <p>Once you reach enough points, redeem them for free menu items. Tacos on us!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rewards-cta">
+                        <a href="login.html" class="btn btn-primary btn-lg">
+                            <i class="fas fa-gift"></i> View My Rewards
+                        </a>
+                        <p class="rewards-note">Already have an account? Log in to check your points balance.</p>
+                    </div>
+                </div>
+
+                <div class="rewards-card">
+                    <div class="rewards-card-inner">
+                        <div class="rewards-card-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Taquitos Feliz Rewards</h3>
+                        <div class="rewards-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Earn points on every order</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Redeem for free menu items</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Exclusive member deals</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Birthday rewards</span>
+                            </div>
+                        </div>
+                        <div class="rewards-card-footer">
+                            <a href="register.html" class="join-link">Free to join</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order section" id="order">
+        <div class="container">
+            <div class="order-wrapper">
+                <div class="order-content">
+                    <span class="section-subtitle">Ready to Eat?</span>
+                    <h2 class="section-title">Order Ahead</h2>
+                    <p>Skip the line! Order your favorite dishes online and pick them up fresh from our truck. Fast, easy, and delicious.</p>
+
+                    <div class="order-options">
+                        <div class="order-option">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Order Online</h4>
+                            <p>Place your order ahead of time through our website</p>
+                        </div>
+                        <div class="order-option">
+                            <i class="fas fa-truck"></i>
+                            <h4>Pickup at Truck</h4>
+                            <p>Swing by our location and grab your order fresh!</p>
+                        </div>
+                    </div>
+
+                    <a href="https://themenustar2.com/webspace/menus.php?code=ordertaquitosfeliz.com" class="btn btn-primary btn-lg" target="_blank">
+                        <i class="fas fa-shopping-bag"></i> Start Your Order
+                    </a>
+                </div>
+
+                <div class="order-image">
+                    <img src="images/order-placeholder.jpg" alt="Delicious Mexican Food" onerror="this.parentElement.classList.add('placeholder-active')">
+                    <div class="img-placeholder">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Order Image</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location section" id="location">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Find Our Truck</span>
+                <h2 class="section-title">Our Location</h2>
+            </div>
+
+            <div class="location-grid">
+                <div class="location-info">
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="location-details">
+                            <h4>Address</h4>
+                            <p>7413 Fauntleroy Way SW<br>Seattle, WA 98136</p>
+                            <a href="https://maps.google.com/?q=7413+Fauntleroy+Way+SW+Seattle+WA+98136" target="_blank" class="directions-link">
+                                <i class="fas fa-directions"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="location-details">
+                            <h4>Hours</h4>
+                            <ul class="hours-list">
+                                <li><span>Monday</span><span>11:00 AM - 9:00 PM</span></li>
+                                <li><span>Tuesday</span><span>11:00 AM - 9:00 PM</span></li>
+                                <li><span>Wednesday</span><span>11:00 AM - 9:00 PM</span></li>
+                                <li><span>Thursday</span><span>11:00 AM - 9:00 PM</span></li>
+                                <li><span>Friday</span><span>11:00 AM - 10:00 PM</span></li>
+                                <li><span>Saturday</span><span>11:00 AM - 10:00 PM</span></li>
+                                <li><span>Sunday</span><span>11:00 AM - 9:00 PM</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="location-details">
+                            <h4>Contact</h4>
+                            <p><a href="tel:+12065550123">(206) 555-0123</a></p>
+                            <p><a href="mailto:info@taquitosfeliz.com">info@taquitosfeliz.com</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <!-- Map Placeholder - Replace with actual Google Maps embed -->
+                    <div class="map-placeholder" id="map">
+                        <div class="map-overlay">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>Interactive Map</p>
+                            <span>7413 Fauntleroy Way SW, Seattle, WA 98136</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe for exclusive deals, new menu items, and updates on where to find our truck!</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">
+                        <img src="images/pageLogo.png" alt="Taquitos Feliz Dos">
+                    </a>
+                    <p>Seattle's favorite taco truck bringing authentic Mexican street food since 2009. Every dish is made with love, fresh ingredients, and traditional recipes.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#specials">Specials</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#rewards">Rewards</a></li>
+                        <li><a href="#order">Order Pickup</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>7413 Fauntleroy Way SW<br>Seattle, WA 98136</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+12065550123">(206) 555-0123</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@taquitosfeliz.com">info@taquitosfeliz.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li><span>Mon - Thu:</span> 11AM - 9PM</li>
+                        <li><span>Fri - Sat:</span> 11AM - 10PM</li>
+                        <li><span>Sunday:</span> 11AM - 9PM</li>
+                    </ul>
+                    <a href="#order" class="btn btn-primary btn-sm">Order Now</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Taquitos Feliz. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Review Modal -->
+    <div class="modal" id="review-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3>Leave a Review</h3>
+            <form class="review-form" id="review-form">
+                <div class="form-group">
+                    <label>Your Rating</label>
+                    <div class="star-rating" id="star-rating">
+                        <i class="far fa-star" data-rating="1"></i>
+                        <i class="far fa-star" data-rating="2"></i>
+                        <i class="far fa-star" data-rating="3"></i>
+                        <i class="far fa-star" data-rating="4"></i>
+                        <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                    <input type="hidden" name="rating" id="rating-value" required>
+                </div>
+                <div class="form-group">
+                    <label for="reviewer-name">Your Name</label>
+                    <input type="text" id="reviewer-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="review-text">Your Review</label>
+                    <textarea id="review-text" name="review" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Review</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

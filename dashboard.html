@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Taquitos Feliz Rewards Dashboard">
+    <title>My Rewards | Taquitos Feliz</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="dashboard-page">
+    <!-- Dashboard Header -->
+    <header class="dashboard-header">
+        <div class="container">
+            <a href="index.html" class="dashboard-logo">
+                <img src="images/pageLogo.png" alt="Taquitos Feliz Dos" class="dashboard-logo-img">
+            </a>
+
+            <nav class="dashboard-nav">
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="index.html#menu" class="nav-link">
+                    <i class="fas fa-utensils"></i>
+                    <span>Menu</span>
+                </a>
+                <a href="#" class="nav-link active">
+                    <i class="fas fa-gift"></i>
+                    <span>Rewards</span>
+                </a>
+            </nav>
+
+            <div class="dashboard-user">
+                <div class="user-info">
+                    <span class="user-name">Maria Garcia</span>
+                    <span class="user-email">maria@email.com</span>
+                </div>
+                <a href="login.html" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="dashboard-main">
+        <div class="container">
+            <!-- Welcome Section -->
+            <section class="dashboard-welcome">
+                <div class="welcome-text">
+                    <h1>Welcome back, Maria!</h1>
+                    <p>Here's your rewards summary</p>
+                </div>
+                <a href="index.html#order" class="btn btn-primary">
+                    <i class="fas fa-shopping-bag"></i> Order Now & Earn Points
+                </a>
+            </section>
+
+            <!-- Reward Code Card -->
+            <section class="reward-code-section">
+                <div class="reward-code-card">
+                    <div class="code-header">
+                        <i class="fas fa-qrcode"></i>
+                        <h3>Your Reward Code</h3>
+                    </div>
+                    <div class="code-display">
+                        <span class="code">TF-M7X3B2</span>
+                        <button class="copy-btn" onclick="copyCode()">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+                    <p class="code-instruction">Show this code when you order to earn points!</p>
+                </div>
+            </section>
+
+            <!-- Stats Cards -->
+            <section class="dashboard-stats">
+                <div class="stat-card points-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">350</span>
+                        <span class="stat-label">Total Points</span>
+                    </div>
+                    <div class="stat-badge">
+                        <i class="fas fa-arrow-up"></i> +50 this week
+                    </div>
+                </div>
+
+                <div class="stat-card visits-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-receipt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">12</span>
+                        <span class="stat-label">Total Visits</span>
+                    </div>
+                </div>
+
+                <div class="stat-card rewards-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">2</span>
+                        <span class="stat-label">Rewards Redeemed</span>
+                    </div>
+                </div>
+
+                <div class="stat-card member-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">6 mo</span>
+                        <span class="stat-label">Member Since</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress to Next Reward -->
+            <section class="progress-section">
+                <div class="progress-card">
+                    <div class="progress-header">
+                        <h3>Progress to Next Reward</h3>
+                        <span class="next-reward">Free Burrito (500 pts)</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 70%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>350 / 500 points</span>
+                        <span class="points-needed">150 points to go!</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Available Rewards -->
+            <section class="rewards-section">
+                <h2 class="section-title">
+                    <i class="fas fa-gift"></i> Available Rewards
+                </h2>
+
+                <div class="rewards-grid">
+                    <div class="reward-item available">
+                        <div class="reward-icon">
+                            <i class="fas fa-glass-water"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h4>Free Drink</h4>
+                            <span class="reward-points">100 points</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Redeem</button>
+                    </div>
+
+                    <div class="reward-item available">
+                        <div class="reward-icon">
+                            <i class="fas fa-taco"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h4>Free Taco</h4>
+                            <span class="reward-points">250 points</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Redeem</button>
+                    </div>
+
+                    <div class="reward-item locked">
+                        <div class="reward-icon">
+                            <i class="fas fa-burrito"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h4>Free Burrito</h4>
+                            <span class="reward-points">500 points</span>
+                        </div>
+                        <div class="locked-badge">
+                            <i class="fas fa-lock"></i> 150 more pts
+                        </div>
+                    </div>
+
+                    <div class="reward-item locked">
+                        <div class="reward-icon">
+                            <i class="fas fa-plate-wheat"></i>
+                        </div>
+                        <div class="reward-details">
+                            <h4>Free Plate</h4>
+                            <span class="reward-points">1000 points</span>
+                        </div>
+                        <div class="locked-badge">
+                            <i class="fas fa-lock"></i> 650 more pts
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transaction History -->
+            <section class="history-section">
+                <h2 class="section-title">
+                    <i class="fas fa-history"></i> Points History
+                </h2>
+
+                <div class="history-table">
+                    <div class="history-item earn">
+                        <div class="history-icon">
+                            <i class="fas fa-plus-circle"></i>
+                        </div>
+                        <div class="history-details">
+                            <span class="history-desc">Order #1234 - Taco Plate</span>
+                            <span class="history-date">Dec 8, 2024</span>
+                        </div>
+                        <span class="history-points">+50 pts</span>
+                    </div>
+
+                    <div class="history-item earn">
+                        <div class="history-icon">
+                            <i class="fas fa-plus-circle"></i>
+                        </div>
+                        <div class="history-details">
+                            <span class="history-desc">Order #1198 - Breakfast Burrito</span>
+                            <span class="history-date">Dec 5, 2024</span>
+                        </div>
+                        <span class="history-points">+30 pts</span>
+                    </div>
+
+                    <div class="history-item redeem">
+                        <div class="history-icon">
+                            <i class="fas fa-minus-circle"></i>
+                        </div>
+                        <div class="history-details">
+                            <span class="history-desc">Redeemed: Free Taco</span>
+                            <span class="history-date">Nov 28, 2024</span>
+                        </div>
+                        <span class="history-points">-250 pts</span>
+                    </div>
+
+                    <div class="history-item earn">
+                        <div class="history-icon">
+                            <i class="fas fa-plus-circle"></i>
+                        </div>
+                        <div class="history-details">
+                            <span class="history-desc">Order #1087 - Family Platter</span>
+                            <span class="history-date">Nov 25, 2024</span>
+                        </div>
+                        <span class="history-points">+120 pts</span>
+                    </div>
+
+                    <div class="history-item bonus">
+                        <div class="history-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="history-details">
+                            <span class="history-desc">Welcome Bonus!</span>
+                            <span class="history-date">Jun 15, 2024</span>
+                        </div>
+                        <span class="history-points">+50 pts</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-outline btn-block load-more">
+                    View All History
+                </button>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <div class="container">
+            <p>&copy; 2024 Taquitos Feliz. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Help</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Demo Notice -->
+    <div class="demo-banner">
+        <i class="fas fa-info-circle"></i>
+        <span>Demo Mode: This is a preview of the customer dashboard</span>
+        <a href="admin.html" class="admin-link">View Admin Panel <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        function copyCode() {
+            const code = document.querySelector('.code').textContent;
+            navigator.clipboard.writeText(code).then(() => {
+                const btn = document.querySelector('.copy-btn');
+                btn.innerHTML = '<i class="fas fa-check"></i>';
+                setTimeout(() => {
+                    btn.innerHTML = '<i class="fas fa-copy"></i>';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taquitos Feliz Admin Dashboard">
+    <title>Admin Dashboard | Taquitos Feliz</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="admin-page">
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="container">
+            <a href="index.html" class="admin-logo">
+                <img src="images/pageLogo.png" alt="Taquitos Feliz Dos" class="admin-logo-img">
+                <span class="admin-badge">ADMIN</span>
+            </a>
+
+            <div class="admin-user">
+                <div class="user-info">
+                    <span class="user-name">Owner Account</span>
+                    <span class="user-role">Administrator</span>
+                </div>
+                <a href="login.html" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Main Content -->
+    <main class="admin-main">
+        <div class="container">
+            <!-- Admin Stats Overview -->
+            <section class="admin-stats">
+                <div class="admin-stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">127</span>
+                        <span class="stat-label">Total Members</span>
+                    </div>
+                </div>
+
+                <div class="admin-stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">45,230</span>
+                        <span class="stat-label">Total Points Issued</span>
+                    </div>
+                </div>
+
+                <div class="admin-stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">89</span>
+                        <span class="stat-label">Rewards Redeemed</span>
+                    </div>
+                </div>
+
+                <div class="admin-stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">New This Week</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Search Customer Section -->
+            <section class="search-section">
+                <div class="search-card">
+                    <h2><i class="fas fa-search"></i> Find Customer</h2>
+                    <p>Search by reward code or email to view and manage customer points</p>
+
+                    <div class="search-form">
+                        <div class="search-input-wrapper">
+                            <i class="fas fa-ticket-alt"></i>
+                            <input type="text" id="search-input" placeholder="Enter reward code (e.g., TF-M7X3B2) or email">
+                            <button class="search-btn" onclick="searchCustomer()">
+                                <i class="fas fa-search"></i> Search
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Search Result -->
+                    <div class="search-result" id="search-result">
+                        <div class="customer-found">
+                            <div class="customer-header">
+                                <div class="customer-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="customer-info">
+                                    <h3>Maria Garcia</h3>
+                                    <p>maria@email.com</p>
+                                    <span class="customer-code">Code: TF-M7X3B2</span>
+                                </div>
+                                <div class="customer-points-display">
+                                    <span class="points-number">350</span>
+                                    <span class="points-label">Points</span>
+                                </div>
+                            </div>
+
+                            <div class="customer-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Member since: Jun 15, 2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-receipt"></i>
+                                    <span>Total visits: 12</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-gift"></i>
+                                    <span>Rewards redeemed: 2</span>
+                                </div>
+                            </div>
+
+                            <!-- Add/Remove Points Form -->
+                            <div class="points-management">
+                                <h4>Manage Points</h4>
+                                <div class="points-form">
+                                    <div class="points-input-group">
+                                        <label>Points Amount</label>
+                                        <input type="number" id="points-amount" placeholder="Enter points" min="1">
+                                    </div>
+                                    <div class="points-input-group">
+                                        <label>Reason</label>
+                                        <select id="points-reason">
+                                            <option value="">Select reason...</option>
+                                            <option value="purchase">Purchase</option>
+                                            <option value="bonus">Bonus/Promotion</option>
+                                            <option value="adjustment">Manual Adjustment</option>
+                                            <option value="redeem">Redeem Reward</option>
+                                        </select>
+                                    </div>
+                                    <div class="points-input-group">
+                                        <label>Notes (Optional)</label>
+                                        <input type="text" id="points-notes" placeholder="Order #, description, etc.">
+                                    </div>
+                                </div>
+                                <div class="points-actions">
+                                    <button class="btn btn-success" onclick="addPoints()">
+                                        <i class="fas fa-plus"></i> Add Points
+                                    </button>
+                                    <button class="btn btn-danger" onclick="removePoints()">
+                                        <i class="fas fa-minus"></i> Remove Points
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Customer Transaction History -->
+                            <div class="customer-history">
+                                <h4>Recent Activity</h4>
+                                <div class="mini-history">
+                                    <div class="mini-history-item earn">
+                                        <span class="date">Dec 8</span>
+                                        <span class="desc">Order #1234</span>
+                                        <span class="points">+50</span>
+                                    </div>
+                                    <div class="mini-history-item earn">
+                                        <span class="date">Dec 5</span>
+                                        <span class="desc">Order #1198</span>
+                                        <span class="points">+30</span>
+                                    </div>
+                                    <div class="mini-history-item redeem">
+                                        <span class="date">Nov 28</span>
+                                        <span class="desc">Free Taco</span>
+                                        <span class="points">-250</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- All Customers List -->
+            <section class="customers-section">
+                <div class="customers-card">
+                    <div class="customers-header">
+                        <h2><i class="fas fa-users"></i> All Customers</h2>
+                        <div class="customers-filter">
+                            <select id="sort-by">
+                                <option value="recent">Most Recent</option>
+                                <option value="points-high">Highest Points</option>
+                                <option value="points-low">Lowest Points</option>
+                                <option value="name">Name A-Z</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="customers-table">
+                        <div class="table-header">
+                            <span class="col-code">Reward Code</span>
+                            <span class="col-name">Name</span>
+                            <span class="col-email">Email</span>
+                            <span class="col-points">Points</span>
+                            <span class="col-joined">Joined</span>
+                            <span class="col-action">Action</span>
+                        </div>
+
+                        <div class="table-row">
+                            <span class="col-code"><code>TF-M7X3B2</code></span>
+                            <span class="col-name">Maria Garcia</span>
+                            <span class="col-email">maria@email.com</span>
+                            <span class="col-points"><strong>350</strong></span>
+                            <span class="col-joined">Jun 15, 2024</span>
+                            <span class="col-action">
+                                <button class="btn-icon" title="View Details"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon" title="Add Points"><i class="fas fa-plus"></i></button>
+                            </span>
+                        </div>
+
+                        <div class="table-row">
+                            <span class="col-code"><code>TF-K2P9L4</code></span>
+                            <span class="col-name">James Wilson</span>
+                            <span class="col-email">james.w@email.com</span>
+                            <span class="col-points"><strong>890</strong></span>
+                            <span class="col-joined">Mar 22, 2024</span>
+                            <span class="col-action">
+                                <button class="btn-icon" title="View Details"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon" title="Add Points"><i class="fas fa-plus"></i></button>
+                            </span>
+                        </div>
+
+                        <div class="table-row">
+                            <span class="col-code"><code>TF-R5N8Q1</code></span>
+                            <span class="col-name">Sarah Johnson</span>
+                            <span class="col-email">sarah.j@email.com</span>
+                            <span class="col-points"><strong>1,250</strong></span>
+                            <span class="col-joined">Jan 10, 2024</span>
+                            <span class="col-action">
+                                <button class="btn-icon" title="View Details"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon" title="Add Points"><i class="fas fa-plus"></i></button>
+                            </span>
+                        </div>
+
+                        <div class="table-row">
+                            <span class="col-code"><code>TF-D4H7T9</code></span>
+                            <span class="col-name">Mike Chen</span>
+                            <span class="col-email">mike.c@email.com</span>
+                            <span class="col-points"><strong>175</strong></span>
+                            <span class="col-joined">Nov 5, 2024</span>
+                            <span class="col-action">
+                                <button class="btn-icon" title="View Details"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon" title="Add Points"><i class="fas fa-plus"></i></button>
+                            </span>
+                        </div>
+
+                        <div class="table-row">
+                            <span class="col-code"><code>TF-W3Y6F2</code></span>
+                            <span class="col-name">Lisa Brown</span>
+                            <span class="col-email">lisa.b@email.com</span>
+                            <span class="col-points"><strong>520</strong></span>
+                            <span class="col-joined">Aug 18, 2024</span>
+                            <span class="col-action">
+                                <button class="btn-icon" title="View Details"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon" title="Add Points"><i class="fas fa-plus"></i></button>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="table-pagination">
+                        <button class="btn btn-outline btn-sm" disabled><i class="fas fa-chevron-left"></i> Previous</button>
+                        <span class="page-info">Page 1 of 13</span>
+                        <button class="btn btn-outline btn-sm">Next <i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Add Points (for fast checkout) -->
+            <section class="quick-add-section">
+                <div class="quick-add-card">
+                    <h2><i class="fas fa-bolt"></i> Quick Add Points</h2>
+                    <p>Fast way to add points during checkout - just enter the customer's code and purchase amount</p>
+
+                    <div class="quick-add-form">
+                        <div class="quick-input">
+                            <label>Reward Code</label>
+                            <input type="text" placeholder="TF-XXXXXX" id="quick-code">
+                        </div>
+                        <div class="quick-input">
+                            <label>Purchase Amount ($)</label>
+                            <input type="number" placeholder="0.00" id="quick-amount" step="0.01">
+                        </div>
+                        <div class="quick-result">
+                            <label>Points to Add</label>
+                            <span class="calculated-points" id="calculated-points">0 pts</span>
+                            <small>(10 pts per $1)</small>
+                        </div>
+                        <button class="btn btn-success btn-lg" onclick="quickAddPoints()">
+                            <i class="fas fa-plus-circle"></i> Add Points
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="admin-footer">
+        <div class="container">
+            <p>&copy; 2024 Taquitos Feliz - Admin Panel</p>
+        </div>
+    </footer>
+
+    <!-- Demo Notice -->
+    <div class="demo-banner admin-demo">
+        <i class="fas fa-info-circle"></i>
+        <span>Demo Mode: This is a preview of the admin dashboard for the owner</span>
+        <a href="dashboard.html" class="admin-link">View Customer Dashboard <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Demo: Calculate points
+        document.getElementById('quick-amount').addEventListener('input', function() {
+            const amount = parseFloat(this.value) || 0;
+            const points = Math.floor(amount * 10);
+            document.getElementById('calculated-points').textContent = points + ' pts';
+        });
+
+        // Demo: Search customer
+        function searchCustomer() {
+            const searchResult = document.getElementById('search-result');
+            searchResult.style.display = 'block';
+            searchResult.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Demo: Add points
+        function addPoints() {
+            const amount = document.getElementById('points-amount').value;
+            if (amount) {
+                alert('Demo: Added ' + amount + ' points to customer account!');
+            } else {
+                alert('Please enter a points amount');
+            }
+        }
+
+        // Demo: Remove points
+        function removePoints() {
+            const amount = document.getElementById('points-amount').value;
+            if (amount) {
+                alert('Demo: Removed ' + amount + ' points from customer account!');
+            } else {
+                alert('Please enter a points amount');
+            }
+        }
+
+        // Demo: Quick add points
+        function quickAddPoints() {
+            const code = document.getElementById('quick-code').value;
+            const amount = document.getElementById('quick-amount').value;
+
+            if (!code || !amount) {
+                alert('Please enter both reward code and purchase amount');
+                return;
+            }
+
+            const points = Math.floor(parseFloat(amount) * 10);
+            alert('Demo: Added ' + points + ' points to account ' + code + '!');
+        }
+    </script>
+</body>
+</html>
